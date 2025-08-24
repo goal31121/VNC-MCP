@@ -106,16 +106,6 @@ The docker container will automatically update itself and operate with the host'
 
 Please see the [Command-line Reference] for details.
 
-## Contributing
-
-Contributions are very welcome.
-To learn more, see the [Contributor Guide].
-
-Test with `nox`, but if you want to interactively test `mcp`, do this:
-
-```bash
-npx @modelcontextprotocol/inspector poetry run vnc-mcp
-```
 
 ## License
 
